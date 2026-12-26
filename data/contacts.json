@@ -1,0 +1,47 @@
+[
+    {
+        "id": "d2e28cb1-f5ee-4fc4-b363-18d3f42f6231",
+        "name": "Aruzhan",
+        "email": "aruzhan@example.com",
+        "phone": "+77010000001",
+        "group": "friends",
+        "createdAt": "2026-12-25T09:00:00.000Z",
+        "updatedAt": "2026-12-25T09:00:00.000Z"
+    },
+    {
+        "id": "05aaac92-fdd9-4e8a-9e94-587b782657b2",
+        "name": "Dana",
+        "email": "dana@example.com",
+        "phone": "+77010000002",
+        "group": "family",
+        "createdAt": "2026-12-25T09:00:00.000Z",
+        "updatedAt": "2026-12-25T09:00:00.000Z"
+    },
+    {
+        "id": "b2e7c054-55f4-4d69-9c9e-9d9f876f6233",
+        "name": "Aida",
+        "email": "aida@example.com",
+        "phone": "+77010000003",
+        "group": "work",
+        "createdAt": "2026-12-25T09:00:00.000Z",
+        "updatedAt": "2026-12-25T09:00:00.000Z"
+    },
+    {
+        "id": "96cc8c16-2562-4eda-8fb1-d130adc62844",
+        "name": "Gaukhar",
+        "email": "gaukhar@example.com",
+        "phone": "+77010000004",
+        "group": "friends",
+        "createdAt": "2026-12-25T09:00:00.000Z",
+        "updatedAt": "2026-12-25T09:00:00.000Z"
+    },
+    {
+        "id": "ecda4781-4c97-4e45-8c86-83a739f91755",
+        "name": "Alina",
+        "email": "alina@example.com",
+        "phone": "+77010000005",
+        "group": "family",
+        "createdAt": "2026-12-25T09:00:00.000Z",
+        "updatedAt": "2026-12-25T09:00:00.000Z"
+    }
+]
